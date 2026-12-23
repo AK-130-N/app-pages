@@ -1,0 +1,5 @@
+# app-ads.txt (IAB Tech Lab ads.txt spec v1.1)
+# Uranai Kensho Kiroku by Uranai no Tomoshibi
+CONTACT=support@mail.uranainotomoshibi.com
+OWNERDOMAIN=uranainotomoshibi.com
+google.com, pub-8458108860865636, DIRECT, f08c47fec0942fa0
